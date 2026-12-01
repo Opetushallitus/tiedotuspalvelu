@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/>
     </parent>
     <groupId>fi.vm.sade.oppijanumerorekisteri</groupId>
@@ -16,7 +16,7 @@
     <packaging>jar</packaging>
 
     <properties>
-        <aws.java.sdk.version>2.59.3</aws.java.sdk.version>
+        <aws.java.sdk.version>2.59.13</aws.java.sdk.version>
         <logback.version>1.5.22</logback.version>
         <java.version>21</java.version>
     </properties>
@@ -109,7 +109,7 @@
         <dependency>
             <groupId>software.amazon.awssdk.crt</groupId>
             <artifactId>aws-crt</artifactId>
-            <version>0.50.0</version>
+            <version>0.50.2</version>
         </dependency>
         <dependency>
             <groupId>software.amazon.awssdk</groupId>
@@ -138,12 +138,12 @@
         <dependency>
             <groupId>org.springdoc</groupId>
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-            <version>3.2.0</version>
+            <version>3.2.1</version>
         </dependency>
         <dependency>
             <groupId>com.github.kagkarlsson</groupId>
             <artifactId>db-scheduler-spring-boot-4-starter</artifactId>
-            <version>17.1.0</version>
+            <version>17.3.0</version>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
