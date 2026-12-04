@@ -5,8 +5,8 @@ source "$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )/lib/common-functions.s
 function main {
   cd "${repo}/web"
   init_nodejs
-  npm_ci_if_needed
-  npx webpack serve --config-name omat-viestit
+  pnpm_ci_if_needed
+  pnpm exec webpack serve --config-name omat-viestit
 }
 
 main "$@"

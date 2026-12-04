@@ -17,8 +17,8 @@ function main {
 
   cd "${repo}/web"
   init_nodejs
-  npm_ci_if_needed
-  npx webpack build
+  pnpm_ci_if_needed
+  pnpm exec webpack build
 
   wait_for_container_to_be_healthy oph-tiedotuspalvelu-test-db
   wait_for_container_to_be_healthy oph-tiedotuspalvelu-keycloak
@@ -26,9 +26,9 @@ function main {
   start_backend
 
   cd "${repo}/web"
-  npx playwright install-deps
-  npx playwright install chromium
-  npx playwright test "$@"
+  pnpm exec playwright install-deps
+  pnpm exec playwright install chromium
+  pnpm exec playwright test "$@"
 }
 
 function start_backend {

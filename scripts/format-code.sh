@@ -12,13 +12,13 @@ function main {
 function run_prettier_format {
   cd "$repo/infra"
   init_nodejs
-  npm_ci_if_needed
-  npx prettier . --write
+  pnpm_ci_if_needed
+  pnpm exec prettier . --write
 
   cd "$repo/web"
   init_nodejs
-  npm_ci_if_needed
-  npx prettier . --write
+  pnpm_ci_if_needed
+  pnpm exec prettier . --write
 }
 
 function run_java_format {
