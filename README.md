@@ -1,5 +1,12 @@
 # Tiedotuspalvelu
 
+## JavaScript dependencies
+
+The JavaScript packages use pnpm via Corepack. With the Node.js version from
+`.nvmrc` selected, run `corepack enable`, then run
+`corepack pnpm install --frozen-lockfile` in each of `infra`, `web`, and
+`scripts/ci` as needed.
+
 Vuokaavio tiedotteen kulkemisesta järjestelmässä: [vuokaavio](./flowchart.md)
 
 Tilakaavio tiedotteen kulkemisesta järjestelmässä: [tilakaavio](./state-diagram.md)
@@ -116,4 +123,3 @@ Tilatieto "Sent for printing and enveloping" saatu Suomi.filtä
 }
 ```
 ### TESTI
-

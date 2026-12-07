@@ -12,13 +12,13 @@ function main {
 function run_prettier_check {
   cd "$repo/infra"
   init_nodejs
-  npm_ci_if_needed
-  npx prettier . --check
+  pnpm_ci_if_needed
+  pnpm exec prettier . --check
 
   cd "$repo/web"
   init_nodejs
-  npm_ci_if_needed
-  npx prettier . --check
+  pnpm_ci_if_needed
+  pnpm exec prettier . --check
 }
 
 function run_java_check {
