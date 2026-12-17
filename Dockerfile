@@ -16,8 +16,8 @@ COPY . .
 WORKDIR /app/web
 RUN source "$NVM_DIR/nvm.sh" --no-use \
     && nvm use \
-    && npm ci \
-    && npx webpack build
+    && corepack pnpm install --frozen-lockfile \
+    && corepack pnpm run build
 
 WORKDIR /app
 RUN mvn --batch-mode clean package -s codebuild-mvn-settings.xml -DskipTests
