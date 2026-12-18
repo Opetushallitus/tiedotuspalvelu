@@ -1,4 +1,4 @@
-FROM maven:3.10.2-amazoncorretto-21-al2023@sha256:11d4de2b739e31cae146ac829506f4b9cc38f9fac8ff8d6c98bf2dc9eee22a1e AS build
+FROM maven:3.10.3-amazoncorretto-21-al2023@sha256:f4b8761050882c5a4b252503f8ad834d53b9f8f4954da0ff21ff60ca5507f4f6 AS build
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
