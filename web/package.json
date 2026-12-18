@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@playwright/test": "1.66.0",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "css-loader": "7.1.5",
     "csv-parse": "7.0.3",
