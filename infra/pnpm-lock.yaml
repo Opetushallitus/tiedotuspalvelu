@@ -187,10 +187,10 @@ importers:
     dependencies:
       '@aws-sdk/client-iam':
         specifier: ^3.691.0
-        version: 3.1191.0
+        version: 3.1192.0
       '@aws-sdk/client-sts':
         specifier: ^3.693.0
-        version: 3.1191.0
+        version: 3.1192.0
       '@types/node':
         specifier: 26.6.5
         version: 26.6.5
@@ -228,12 +228,12 @@ packages:
       - jsonschema
       - semver
 
-  '@aws-sdk/client-iam@3.1191.0':
-    resolution: {integrity: sha512-qcEZtuauVXUj4EPxnibQtuz2vMgkYi84CGBcsRcNGN2o0h3cfgBOWVZjZFdTvuR7DVjGPZMh2YhbYHw+mgm28w==}
+  '@aws-sdk/client-iam@3.1192.0':
+    resolution: {integrity: sha512-KypYWrrIIt2mCsdI497nStwapVui6/xuQrUsPVm1NgKxnRuSsDzsNDNJHathXhXaRZCO3QkY9PWb761FhFbeOw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-sts@3.1191.0':
-    resolution: {integrity: sha512-i1+a09B3KRpT0epbE5ttZLvqp1shY1AodNIOfxXaRiJu/iR/7UjGsKM/8cYu7umy36KoelYibGdcYgpWo6jGOg==}
+  '@aws-sdk/client-sts@3.1192.0':
+    resolution: {integrity: sha512-y/Vbo9mFlWQAqE9Opw40/wf5lS75nMfme4/Hyl+CyZgVZ7RCwDbz+EJg8NN6dFyWCcMfjq8OjMVDxLuy/vhmQw==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.1':
@@ -446,7 +446,7 @@ snapshots:
 
   '@aws-cdk/cloud-assembly-schema@55.7.0': {}
 
-  '@aws-sdk/client-iam@3.1191.0':
+  '@aws-sdk/client-iam@3.1192.0':
     dependencies:
       '@aws-sdk/core': 3.982.1
       '@aws-sdk/credential-provider-node': 3.973.1
@@ -457,7 +457,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-sts@3.1191.0':
+  '@aws-sdk/client-sts@3.1192.0':
     dependencies:
       '@aws-sdk/core': 3.982.1
       '@aws-sdk/credential-provider-node': 3.973.1
