@@ -1,6 +1,6 @@
 const path = require("node:path");
 const HtmlWebpackPlugin = require("html-webpack-plugin");
-const MinimizerPlugin = require('minimizer-webpack-plugin');
+const MinimizerPlugin = require("minimizer-webpack-plugin");
 
 const commonRules = [
   {
