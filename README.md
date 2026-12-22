@@ -4,7 +4,7 @@
 
 The JavaScript packages use pnpm via Corepack. With the Node.js version from
 `.nvmrc` selected, run `corepack enable`, then run
-`corepack pnpm install --frozen-lockfile` in each of `infra`, `web`, and
+`corepack pnpm ci` in each of `infra`, `web`, and
 `scripts/ci` as needed.
 
 Vuokaavio tiedotteen kulkemisesta järjestelmässä: [vuokaavio](./flowchart.md)
