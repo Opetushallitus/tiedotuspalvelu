@@ -1,5 +1,6 @@
 const path = require("node:path");
 const HtmlWebpackPlugin = require("html-webpack-plugin");
+const MinimizerPlugin = require('minimizer-webpack-plugin');
 
 const commonRules = [
   {
@@ -34,6 +35,14 @@ module.exports = function () {
       mode: "development",
       entry: {
         oppija: path.resolve(__dirname, "oppija", "index.tsx"),
+      },
+      optimization: {
+        minimizer: [
+          new MinimizerPlugin({
+            minify: MinimizerPlugin.terserMinify,
+            minimizerOptions: { compress: { passes: 2 } },
+          }),
+        ],
       },
       devServer: {
         port: 8086,
