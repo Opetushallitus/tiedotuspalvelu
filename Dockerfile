@@ -16,7 +16,7 @@ COPY . .
 WORKDIR /app/web
 RUN source "$NVM_DIR/nvm.sh" --no-use \
     && nvm use \
-    && corepack pnpm install --frozen-lockfile \
+    && corepack pnpm ci \
     && corepack pnpm run build
 
 WORKDIR /app
